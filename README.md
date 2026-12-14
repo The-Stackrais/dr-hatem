@@ -33,7 +33,9 @@ To preview, open `index.html` in a browser. The language switch links the two pa
   - It is a rounded, blurred white bar, fixed 14 px below the top of the window and as wide as the content (not full width).
   - It holds the logo, six menu links (Home, Services, About, Reviews, FAQ, Contact), the language switch and a "Book now" button.
   - The menu links sit in one soft pill, and the current section is highlighted with a white pill.
-  - On screens up to 1180 px it turns into a menu button that opens a rounded panel.
+  - On screens up to 1180 px it turns into a menu button that opens an off-canvas drawer. The drawer slides in from the right in English and from the left in Arabic, over a dimmed, blurred page. It holds the logo, a close button, the menu links, the WhatsApp and call buttons, opening hours, the address and social links.
+  - The drawer closes with the X, a tap on the dimmed page, the Escape key or a menu link. While it is open, keyboard focus stays inside it.
+  - WordPress note: the glass effect sits on `.header-inner::before`, not on `.header-inner`. A `backdrop-filter` on the bar itself would trap the fixed drawer inside the bar.
 - **Blue as the default colour,** with soft light-blue gradients on the light sections.
 - **Shorter menu and text.** Articles was removed (menu, footer, and the article teaser section). "Before & After" stays only in the footer with a "Soon" tag. The footer description is down to two sentences.
 - **Footer bottom line.** It now has only the copyright and a "Designed & developed by Stackrais" credit linking to https://stackrais.com/. The general-information disclaimer and the language link were removed (the language switch is in the header). Add the disclaimer back before launch if the client wants it.

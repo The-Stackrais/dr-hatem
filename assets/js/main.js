@@ -33,20 +33,40 @@
     a.rel = 'noopener';
   });
 
-  /* ---- Mobile menu ---- */
+  /* ---- Mobile menu (off-canvas drawer) ---- */
   var toggle = document.querySelector('.nav-toggle');
-  function closeNav() {
-    body.classList.remove('nav-open');
-    if (toggle) toggle.setAttribute('aria-expanded', 'false');
+  var nav = document.getElementById('site-nav');
+  var navClose = document.querySelector('.nav__close');
+  var header = document.querySelector('.site-header');
+  function isOpen() { return body.classList.contains('nav-open'); }
+  function openNav() {
+    body.classList.add('nav-open');
+    toggle.setAttribute('aria-expanded', 'true');
+    if (navClose) setTimeout(function () { navClose.focus(); }, 50);
   }
-  if (toggle) {
-    toggle.addEventListener('click', function () {
-      var open = body.classList.toggle('nav-open');
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  function closeNav(returnFocus) {
+    if (!isOpen()) return;
+    body.classList.remove('nav-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    if (returnFocus) toggle.focus();
+  }
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () { if (isOpen()) closeNav(true); else openNav(); });
+    if (navClose) navClose.addEventListener('click', function () { closeNav(true); });
+    // The dimmed backdrop is the header's ::before, so a click on it targets the header itself
+    if (header) header.addEventListener('click', function (e) { if (e.target === header) closeNav(true); });
+    nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { closeNav(false); }); });
+    document.addEventListener('keydown', function (e) {
+      if (!isOpen()) return;
+      if (e.key === 'Escape') { closeNav(true); return; }
+      if (e.key !== 'Tab') return;
+      // Keep keyboard focus inside the open drawer
+      var items = nav.querySelectorAll('a[href], button');
+      var first = items[0], last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     });
-    document.querySelectorAll('.nav a').forEach(function (a) { a.addEventListener('click', closeNav); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeNav(); });
-    window.addEventListener('resize', function () { if (window.innerWidth > 1180) closeNav(); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 1180) closeNav(false); });
   }
 
   /* ---- Shadow on the sticky bar once the page scrolls ---- */

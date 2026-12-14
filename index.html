@@ -149,17 +149,34 @@
     </a>
 
     <nav class="nav" id="site-nav" aria-label="القائمة الرئيسية">
+      <!-- Drawer head: shown only in the mobile/tablet menu -->
+      <div class="nav__head">
+        <a class="logo" href="index.html" aria-label="مركز د. حاتم النادي، الصفحة الرئيسية">
+          <span class="logo__mark"><svg aria-hidden="true"><use href="#i-leaf"/></svg></span>
+          <span class="logo__text"><span class="logo__name">مركز د. حاتم النادي</span><span class="logo__sub">للجلدية والتجميل</span></span>
+        </a>
+        <button class="nav__close" type="button" aria-label="إغلاق القائمة"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
       <ul class="nav__list">
-        <li><a class="nav__link" href="#top">الرئيسية</a></li>
-        <li><a class="nav__link" href="#services">الخدمات</a></li>
-        <li><a class="nav__link" href="#about">عن الدكتور</a></li>
-        <li><a class="nav__link" href="#reviews">آراء المرضى</a></li>
-        <li><a class="nav__link" href="#faq">الأسئلة الشائعة</a></li>
-        <li><a class="nav__link" href="#location">تواصل معنا</a></li>
+        <li><a class="nav__link" href="#top"><span>الرئيسية</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#services"><span>الخدمات</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#about"><span>عن الدكتور</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#reviews"><span>آراء المرضى</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#faq"><span>الأسئلة الشائعة</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#location"><span>تواصل معنا</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
       </ul>
       <div class="nav__mobile-cta">
         <a class="btn btn--wa" data-wa href="https://wa.me/201015897227"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>احجز على واتساب</a>
         <a class="btn btn--outline" href="tel:+201015897227"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>اتصل: <span class="ltr">+20 10 15897227</span></a>
+      </div>
+      <div class="nav__info">
+        <div class="nav__info-item"><span class="nav__info-icon"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-clock"/></svg></span><div><strong>مواعيد العمل</strong><span>الأحد: من <span class="ltr">1:00</span> م إلى <span class="ltr">8:30</span> م</span><small>باقي الأيام: <span class="ph">[يضاف لاحقًا]</span></small></div></div>
+        <div class="nav__info-item"><span class="nav__info-icon"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"/></svg></span><div><strong>العنوان</strong><span>برج دار الطب، شارع الجلاء، الزقازيق</span></div></div>
+      </div>
+      <div class="nav__social">
+        <a href="https://www.facebook.com/AlnadyBeutyClinic/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-fb"/></svg></a>
+        <a data-wa href="https://wa.me/201015897227" aria-label="WhatsApp"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        <a href="https://maps.google.com/?cid=14071383180306672452" target="_blank" rel="noopener" aria-label="Google Maps"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-map"/></svg></a>
       </div>
     </nav>
 

@@ -148,17 +148,34 @@
     </a>
 
     <nav class="nav" id="site-nav" aria-label="Main menu">
+      <!-- Drawer head: shown only in the mobile/tablet menu -->
+      <div class="nav__head">
+        <a class="logo" href="index.html" aria-label="Dr. Hatem El Nady Center, home">
+          <span class="logo__mark"><svg aria-hidden="true"><use href="#i-leaf"/></svg></span>
+          <span class="logo__text"><span class="logo__name">Dr. Hatem El Nady</span><span class="logo__sub">Dermatology &amp; Aesthetics Center</span></span>
+        </a>
+        <button class="nav__close" type="button" aria-label="Close menu"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
       <ul class="nav__list">
-        <li><a class="nav__link" href="#top">Home</a></li>
-        <li><a class="nav__link" href="#services">Services</a></li>
-        <li><a class="nav__link" href="#about">About</a></li>
-        <li><a class="nav__link" href="#reviews">Reviews</a></li>
-        <li><a class="nav__link" href="#faq">FAQ</a></li>
-        <li><a class="nav__link" href="#location">Contact</a></li>
+        <li><a class="nav__link" href="#top"><span>Home</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#services"><span>Services</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#about"><span>About</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#reviews"><span>Reviews</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#faq"><span>FAQ</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="nav__link" href="#location"><span>Contact</span><svg class="icon nav__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
       </ul>
       <div class="nav__mobile-cta">
         <a class="btn btn--wa" data-wa href="https://wa.me/201015897227"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Book on WhatsApp</a>
         <a class="btn btn--outline" href="tel:+201015897227"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call +20 10 15897227</a>
+      </div>
+      <div class="nav__info">
+        <div class="nav__info-item"><span class="nav__info-icon"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-clock"/></svg></span><div><strong>Opening hours</strong><span>Sunday: 1:00 PM to 8:30 PM</span><small>Other days: <span class="ph">[To add]</span></small></div></div>
+        <div class="nav__info-item"><span class="nav__info-icon"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"/></svg></span><div><strong>Address</strong><span>Dar El Teb Tower, El Galaa Street, Zagazig</span></div></div>
+      </div>
+      <div class="nav__social">
+        <a href="https://www.facebook.com/AlnadyBeutyClinic/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-fb"/></svg></a>
+        <a data-wa href="https://wa.me/201015897227" aria-label="WhatsApp"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        <a href="https://maps.google.com/?cid=14071383180306672452" target="_blank" rel="noopener" aria-label="Google Maps"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-map"/></svg></a>
       </div>
     </nav>
 
